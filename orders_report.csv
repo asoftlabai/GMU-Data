@@ -1,0 +1,7 @@
+# Daily order report
+order_id,product,qty,unit_price,city
+# Source: sales desk
+# Amounts in INR
+O101,Keyboard,2,750,Bengaluru
+O102,Mouse,3,450,Mysuru
+O103,Monitor,1,8000,Bengaluru

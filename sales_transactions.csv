@@ -1,0 +1,31 @@
+order_id,product,qty,unit_price,city
+O201,Mouse,1,450,Bengaluru
+O202,Mouse,2,450,Mysuru
+O203,Keyboard,3,750,Hubballi
+O204,USB Hub,4,600,Bengaluru
+O205,Monitor,1,8000,Mysuru
+O206,Keyboard,2,750,Hubballi
+O207,Keyboard,3,750,Bengaluru
+O208,Mouse,4,450,Mysuru
+O209,Keyboard,1,750,Hubballi
+O210,Mouse,2,450,Bengaluru
+O211,Keyboard,3,750,Mysuru
+O212,Monitor,4,8000,Hubballi
+O213,USB Hub,1,600,Bengaluru
+O214,Monitor,2,8000,Mysuru
+O215,Mouse,3,450,Hubballi
+O216,USB Hub,4,600,Bengaluru
+O217,Keyboard,1,750,Mysuru
+O218,Mouse,2,450,Hubballi
+O219,Mouse,3,450,Bengaluru
+O220,Keyboard,4,750,Mysuru
+O221,Mouse,1,450,Hubballi
+O222,USB Hub,2,600,Bengaluru
+O223,Keyboard,3,750,Mysuru
+O224,Monitor,4,8000,Hubballi
+O225,Keyboard,1,750,Bengaluru
+O226,Keyboard,2,750,Mysuru
+O227,Monitor,3,8000,Hubballi
+O228,Keyboard,4,750,Bengaluru
+O229,Keyboard,1,750,Mysuru
+O230,Monitor,2,8000,Hubballi
