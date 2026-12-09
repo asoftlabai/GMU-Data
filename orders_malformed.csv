@@ -1,0 +1,5 @@
+order_id,product,qty,unit_price,city
+O101,Keyboard,2,750,Bengaluru
+O102,Mouse,3,450,Mysuru
+O103,Monitor,1,8000,Bengaluru
+O999,Mouse,1,450,Mysuru,EXTRA

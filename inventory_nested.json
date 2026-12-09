@@ -1,0 +1,23 @@
+[
+  {
+    "sku": "P101",
+    "product": "Keyboard",
+    "stock": {
+      "available": 24
+    }
+  },
+  {
+    "sku": "P102",
+    "product": "Mouse",
+    "stock": {
+      "available": 35
+    }
+  },
+  {
+    "sku": "P103",
+    "product": "Monitor",
+    "stock": {
+      "available": 12
+    }
+  }
+]
